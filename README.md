@@ -7,6 +7,7 @@ The included network is fictional. It tests the routing behavior with known resu
 ## Run locally
 
 Use Node.js 20 or later.
+Use Python 3.
 
 ```sh
 npm ci
